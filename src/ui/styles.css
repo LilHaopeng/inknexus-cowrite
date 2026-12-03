@@ -1,0 +1,138 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light dark;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background: var(--color-background-primary, #ffffff);
+  color: var(--color-text-primary, #18181b);
+  font-family: var(--font-sans, "PingFang SC", "Microsoft YaHei", system-ui, sans-serif);
+}
+
+/* Custom subtle scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(128, 128, 145, 0.28);
+  border-radius: 999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(128, 128, 145, 0.45);
+}
+
+/* Tiptap editor reading typography */
+.ink-prose-editor {
+  overflow-anchor: none;
+}
+
+.ink-prose-editor .ProseMirror {
+  outline: none;
+  min-height: 280px;
+  font-family: "Noto Serif SC", "Source Han Serif SC", "Songti SC", Georgia, serif;
+  font-size: 15px;
+  line-height: 1.92;
+  color: var(--color-text-primary, #18181b);
+}
+
+.ink-prose-editor .ProseMirror h1 {
+  font-family: var(--font-sans, system-ui, sans-serif);
+  font-size: 1.25rem;
+  font-weight: 700;
+  margin: 0.5rem 0 0.9rem;
+  padding-bottom: 0.4rem;
+  border-bottom: 1px solid var(--color-border-primary, #e4e4e7);
+}
+
+.ink-prose-editor .ProseMirror h2 {
+  font-family: var(--font-sans, system-ui, sans-serif);
+  font-size: 1.05rem;
+  font-weight: 600;
+  margin: 1rem 0 0.5rem;
+}
+
+.ink-prose-editor .ProseMirror h3 {
+  font-family: var(--font-sans, system-ui, sans-serif);
+  font-size: 0.95rem;
+  font-weight: 600;
+  margin: 0.8rem 0 0.4rem;
+}
+
+.ink-prose-editor .ProseMirror p {
+  margin: 0 0 0.72rem;
+}
+
+.ink-prose-editor.indent-paragraphs .ProseMirror p {
+  text-indent: 2em;
+}
+
+.ink-prose-editor .ProseMirror blockquote {
+  border-left: 3px solid #6d5bd0;
+  padding-left: 0.75rem;
+  margin: 0.6rem 0;
+  color: var(--color-text-secondary, #52525b);
+}
+
+.ink-prose-editor .ProseMirror ul,
+.ink-prose-editor .ProseMirror ol {
+  padding-left: 1.35rem;
+  margin: 0.4rem 0 0.75rem;
+}
+
+.ink-prose-editor .ProseMirror ul {
+  list-style-type: disc;
+}
+
+.ink-prose-editor .ProseMirror ol {
+  list-style-type: decimal;
+}
+
+.ink-prose-editor .ProseMirror p.is-editor-empty:first-child::before {
+  content: attr(data-placeholder);
+  float: left;
+  color: var(--color-text-tertiary, #a1a1aa);
+  pointer-events: none;
+  height: 0;
+  text-indent: 0;
+}
+
+/* Inline annotation highlights */
+.ink-comment-mark {
+  border-radius: 3px;
+  padding: 1px 1px;
+  cursor: pointer;
+  transition: background-color 150ms ease;
+}
+
+.ink-comment-mark[data-comment-source="author"] {
+  background: rgba(245, 158, 11, 0.24);
+  border-bottom: 2px solid rgba(217, 119, 6, 0.85);
+}
+
+.ink-comment-mark[data-comment-source="reviewer"] {
+  background: rgba(99, 102, 241, 0.22);
+  border-bottom: 2px dashed rgba(99, 102, 241, 0.9);
+}
+
+.ink-comment-mark[data-comment-severity="S0"] {
+  background: rgba(239, 68, 68, 0.24);
+  border-bottom: 2px solid rgba(220, 38, 38, 0.9);
+}
+
+.ink-comment-mark.active-flash {
+  outline: 2px solid #6d5bd0;
+  background: rgba(109, 91, 208, 0.32);
+}

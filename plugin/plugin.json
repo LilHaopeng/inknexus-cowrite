@@ -1,0 +1,14 @@
+{
+  "name": "inknexus-cowrite",
+  "displayName": "墨枢共创台",
+  "description": "【口令显式触发】仅当用户明确说出「启动墨枢小说工作台」时才激活的多角色人机共创插件与右侧栏编辑批注台（Swarm 协同世界观/大纲/执笔 + 独立只读盲审 + 个人文风库 + 纯 Node Word 导出）；不干扰日常对话与其他独立小说 Skill。",
+  "version": "0.2.0",
+  "author": "LilHaopeng",
+  "repository": "https://github.com/LilHaopeng/inknexus-cowrite",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "启动墨枢小说工作台：我有一个故事点子，帮我一起聊聊主题、人物和大纲，开始写一本新小说",
+    "启动墨枢小说工作台：我手头已经写了些设定或前几章草稿，帮我导入接着往下写",
+    "启动墨枢小说工作台：我贴一段自己很喜欢的文风样稿，帮我提炼风格并记住到我的个人文风库里"
+  ]
+}
